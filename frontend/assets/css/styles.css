@@ -361,3 +361,91 @@ button, input, select, textarea { font: inherit; }
   body { background: #fff; color: #000; }
   .app { box-shadow: none; border-color: #ccc; background: #fff; }
 }
+
+/* =========================================================
+   Light & blue sections — balance Ink with Paper, Mist and Vertex Blue
+   ========================================================= */
+.section--paper, .section--mist {
+  --ink: #FFFFFF; --ink-2: #F5F5F5; --panel: #F7F7F7;
+  --text: #000000; --muted: #4D4D4D; --muted-2: #58595B; --soft: #333333;
+  --line: #DADADA; --line-2: #C9C9C9;
+  color: var(--text);
+}
+.section--mist { --panel: #FFFFFF; --ink-2: #FFFFFF; }
+.section--paper + .section--paper { border-top: 1px solid #E3E3E3; }
+:where(.section--paper, .section--mist) a { color: var(--blue); }
+:where(.section--paper, .section--mist) a:hover { color: #125C96; }
+:is(.section--paper, .section--mist) .eyebrow,
+:is(.section--paper, .section--mist) .text-sky,
+:is(.section--paper, .section--mist) .form-success { color: var(--blue); }
+:is(.section--paper, .section--mist) .card { background: #fff; border-color: #DADADA; }
+:is(.section--paper, .section--mist) .card--panel { background: var(--panel); }
+.section--mist .card { box-shadow: 0 1px 0 rgba(0,0,0,.03); }
+:is(.section--paper, .section--mist) .btn--ghost { color: #000; border-color: #B5B5B5; }
+:is(.section--paper, .section--mist) .btn--ghost:hover { color: #000; border-color: #000; }
+:is(.section--paper, .section--mist) .btn--light { background: #000; color: #fff; }
+:is(.section--paper, .section--mist) .btn--light:hover { background: #222; color: #fff; }
+:is(.section--paper, .section--mist) .pill { border-color: #C9C9C9; color: #333; }
+:is(.section--paper, .section--mist) .pill:hover { border-color: var(--blue); color: #000; }
+:is(.section--paper, .section--mist) .pill[aria-selected="true"],
+:is(.section--paper, .section--mist) .pill.is-active { background: #000; color: #fff; border-color: #000; }
+:is(.section--paper, .section--mist) .ledger { border-top-color: #000; }
+:is(.section--paper, .section--mist) .ledger__row { border-bottom-color: #DADADA; }
+.section--mist .ledger__row:hover { background: #E2E2E2; }
+:is(.section--paper, .section--mist) .input,
+:is(.section--paper, .section--mist) .select,
+:is(.section--paper, .section--mist) .textarea { color: #000; background: #fff; border-color: #C9C9C9; }
+:is(.section--paper, .section--mist) .input::placeholder { color: #8C8C8C; }
+:is(.section--paper, .section--mist) .bar-track { background: #E0E0E0; }
+:is(.section--paper, .section--mist) .roadmap__m { border-top-color: #000; }
+:is(.section--paper, .section--mist) .roadmap__m::before,
+:is(.section--paper, .section--mist) .steps3 > div::before { background: #000; }
+:is(.section--paper, .section--mist) .steps3 { border-top-color: #000; }
+:is(.section--paper, .section--mist) .steps3 > div:first-child::before { background: var(--sky); }
+:is(.section--paper, .section--mist) .pillar-tab:hover { color: #000; }
+:is(.section--paper, .section--mist) .pillar-tab[aria-selected="true"] { background: #fff; color: #000; }
+.section--paper .pillar-tab[aria-selected="true"] { background: var(--mist); }
+:is(.section--paper, .section--mist) .pillar-tab[aria-selected="true"] .num,
+:is(.section--paper, .section--mist) .pillar-tab .arr { color: var(--blue); }
+:is(.section--paper, .section--mist) .acc--dark { border-top-color: #000; }
+:is(.section--paper, .section--mist) .acc--dark .acc__item { border-bottom-color: #C9C9C9; }
+:is(.section--paper, .section--mist) .acc--dark .acc__btn:hover { background: rgba(0,0,0,.04); }
+:is(.section--paper, .section--mist) .acc--dark .acc__sign { color: var(--blue); }
+:is(.section--paper, .section--mist) .acc--dark .acc__panel { color: #333; }
+:is(.section--paper, .section--mist) .plan li::before { color: var(--blue); }
+:is(.section--paper, .section--mist) .plan--hi { border-color: var(--blue); box-shadow: 0 20px 50px rgba(27,117,188,.12); background: #fff; }
+:is(.section--paper, .section--mist) .recs li::before { color: var(--blue); }
+:is(.section--paper, .section--mist) .stat__n { color: #000; }
+:is(.section--paper, .section--mist) .lit { color: var(--blue); text-shadow: none; }
+
+/* Vertex Blue band */
+.section--blue {
+  --ink: #1767A6; --ink-2: #1767A6; --panel: #1767A6;
+  --text: #FFFFFF; --muted: rgba(255,255,255,.82); --muted-2: rgba(255,255,255,.72); --soft: rgba(255,255,255,.88);
+  --line: rgba(255,255,255,.22); --line-2: rgba(255,255,255,.32);
+  background: var(--blue) radial-gradient(circle at 88% 0%, rgba(4,174,239,.55), rgba(4,174,239,0) 45%);
+  color: #fff; border-top: 0;
+}
+.section--blue a { color: #fff; }
+.section--blue .lit { color: #fff; text-shadow: 0 0 24px rgba(4,174,239,.9); }
+.section--blue .num, .section--blue .eyebrow, .section--blue .text-sky { color: #BFE9FB; }
+.section--blue .muted, .section--blue .lead { color: rgba(255,255,255,.85); }
+.section--blue .btn--primary { background: #fff; color: var(--blue); }
+.section--blue .btn--primary:hover { background: var(--mist); color: #125C96; }
+.section--blue .btn--ghost { color: #fff; border-color: rgba(255,255,255,.55); }
+.section--blue .btn--ghost:hover { border-color: #fff; }
+.section--blue .input, .section--blue .select, .section--blue .textarea { background: #fff; color: #000; border-color: transparent; }
+.section--blue .input::placeholder { color: #6B6B6B; }
+.section--blue .label, .section--blue .form-note { color: rgba(255,255,255,.8); }
+.section--blue .form-success { color: #fff; font-weight: 500; }
+.section--blue .card { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.25); }
+.swot > div { background: var(--ink); }
+:is(.section--paper, .section--mist) .text-amber, :is(.section--paper, .section--mist) .eyebrow--amber { color: #B36F00; }
+:is(.section--paper, .section--mist) .photo {
+  border: 0;
+  background: radial-gradient(circle at 78% 22%, rgba(4,174,239,.85), rgba(4,174,239,0) 38%),
+              linear-gradient(150deg, #1B75BC, #0E4F82);
+  position: relative;
+}
+:is(.section--paper, .section--mist) .photo::before { content: ''; position: absolute; width: 70%; aspect-ratio: 1; left: -18%; bottom: -30%; border-radius: 50%; border: 1px solid rgba(255,255,255,.3); }
+:is(.section--paper, .section--mist) .photo:not(:has(img)) .photo__cap { display: none; }
