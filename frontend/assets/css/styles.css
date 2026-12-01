@@ -594,3 +594,12 @@ button, input, select, textarea { font: inherit; }
 .postit--blue { background: #1B75BC; } .postit--blue::before, .postit--blue::after { background: rgba(255,255,255,.35); }
 .postit--pink { background: #F7A8B8; }
 .hero--clean.section--paper { padding-bottom: clamp(64px, 8vw, 112px); }
+
+/* Data core diagram: slow rotation in brand colours */
+.core__outer, .core__mid { transform-origin: 230px 230px; transform-box: view-box; }
+.core__outer { animation: core-spin 40s linear infinite; }
+.core__mid { animation: core-spin 60s linear infinite reverse; }
+.core__inner { transform-origin: 230px 230px; transform-box: view-box; animation: core-breathe 4s ease-in-out infinite; }
+@keyframes core-spin { to { transform: rotate(360deg); } }
+@keyframes core-breathe { 0%, 100% { fill-opacity: .7; } 50% { fill-opacity: 1; filter: drop-shadow(0 0 14px rgba(4,174,239,.55)); } }
+@media (prefers-reduced-motion: reduce) { .core__outer, .core__mid, .core__inner { animation: none; } }
