@@ -43,38 +43,18 @@
 <main id="main">
 
 <!-- HERO -->
-<section class="hero">
-  <div class="container split">
-    <div class="stack gap-32" style="flex:1 1 540px">
+<section class="hero hero--photo">
+  <div class="hero__media"><img src="assets/img/photos/entrepreneurs-1200.webp" srcset="assets/img/photos/entrepreneurs-1200.webp 1200w, assets/img/photos/entrepreneurs-2400.webp 2400w" sizes="100vw" alt="Three entrepreneurs reviewing their business plans together" style="object-position:70% center" decoding="async" fetchpriority="high"></div>
+  <div class="container">
+    <div class="stack gap-32 hero__copy">
       <p class="eyebrow">Trusted SME data · Kinshasa · Johannesburg</p>
       <h1 class="display">Turning data into Intelligence. Intelligence into <span class="lit">impact</span>.</h1>
       <p class="lead">Vertex Group produces trusted data on small and medium enterprises and the ecosystems that support them. We put it to work for donors, investors, governments, companies and SMEs — in the DRC and South Africa.</p>
       <div class="row">
-        <a class="btn btn--primary" href="scorecard.html#start">Take the free SME Scorecard <span aria-hidden="true">→</span></a>
+        <a class="btn btn--light" href="scorecard.html#start">Take the free SME Scorecard <span aria-hidden="true">→</span></a>
         <a class="btn btn--ghost" href="#products">Get free Barometer headlines</a>
       </div>
-      <p class="xs" style="color:var(--muted-2)">The Scorecard is free for SMEs based in the DRC · French and English</p>
-    </div>
-    <div class="hero__visual" style="flex:1 1 440px">
-      <svg class="hero__orbit" viewBox="0 0 560 560" aria-hidden="true"><circle cx="300" cy="280" r="250" fill="none" stroke="#3A3A3A"/><circle cx="420" cy="140" r="330" fill="none" stroke="#1F1F1F"/></svg>
-      <div class="rise" aria-hidden="true"><i></i><i></i><i></i></div>
-      <div class="report" role="img" aria-label="Sample Vertex SME Scorecard report with a score across five pillars" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-46%);width:min(400px,92%);padding:24px">
-        <div class="card__top"><span>SME Scorecard · Sample report</span><span class="tag tag--amber">Example</span></div>
-        <div style="display:flex;align-items:center;gap:12px;margin-top:8px">
-          <div class="serif" style="font-size:64px;line-height:1">64</div>
-          <div class="xs muted" style="line-height:1.4">/ 100<br>Overall readiness</div>
-        </div>
-        <svg viewBox="0 0 300 270" aria-hidden="true" style="width:100%;height:auto">
-          <polygon points="150.0,40.0 254.6,116.0 214.7,239.0 85.3,239.0 45.4,116.0" fill="none" stroke="#333"/>
-          <polygon points="150.0,77.4 219.0,127.6 192.7,208.7 107.3,208.7 81.0,127.6" fill="none" stroke="#262626"/>
-          <polygon points="150.0,113.7 184.5,138.8 171.3,179.4 128.7,179.4 115.5,138.8" fill="none" stroke="#262626"/>
-          <g stroke="#262626"><line x1="150" y1="150" x2="150" y2="40"/><line x1="150" y1="150" x2="254.6" y2="116"/><line x1="150" y1="150" x2="214.7" y2="239"/><line x1="150" y1="150" x2="85.3" y2="239"/><line x1="150" y1="150" x2="45.4" y2="116"/></g>
-          <polygon points="150.0,70.8 200.2,133.7 191.4,207.0 98.3,221.2 92.5,131.3" fill="rgba(4,174,239,0.18)" stroke="#04AEEF" stroke-width="2" stroke-linejoin="round"/>
-          <g fill="#04AEEF"><circle cx="150" cy="70.8" r="4"/><circle cx="200.2" cy="133.7" r="4"/><circle cx="191.4" cy="207" r="4"/><circle cx="98.3" cy="221.2" r="4"/><circle cx="92.5" cy="131.3" r="4"/></g>
-          <g fill="#A6A6A6" font-size="10" font-family="IBM Plex Mono, monospace" text-anchor="middle"><text x="150" y="24">Commercial</text><text x="262" y="106">Finance</text><text x="226" y="258">Operations</text><text x="74" y="258">Market</text><text x="36" y="106">Governance</text></g>
-        </svg>
-        <div style="border-top:1px solid var(--line);margin-top:8px;padding-top:12px;display:flex;justify-content:space-between;font-size:11px" class="muted"><span>Next step: credit readiness</span><span class="text-sky">View report →</span></div>
-      </div>
+      <p class="xs" style="color:rgba(255,255,255,.7)">The Scorecard is free for SMEs based in the DRC · French and English</p>
     </div>
   </div>
 </section>
@@ -113,6 +93,24 @@
     <div class="stat"><div class="stat__n">5</div><p class="stat__l">African countries of field work</p></div>
     <div class="stat"><div class="stat__n">8</div><p class="stat__l">published data commitments</p></div>
     <div class="stat"><div class="stat__n">38<span class="text-sky">+</span></div><p class="stat__l">years of combined founder experience</p></div>
+  </div>
+</section>
+
+<!-- WHERE WE WORK -->
+<section class="section section--paper" aria-labelledby="ww-h">
+  <div class="container stack gap-40">
+    <div class="sec-head">
+      <div class="sec-head__title"><h2 id="ww-h" class="title">On the ground, <span class="lit">where</span> decisions are made.</h2></div>
+      <p class="sec-head__aside">Two hubs, one method. Our teams collect the data themselves, in the markets they know.</p>
+    </div>
+    <div class="tiles">
+      <a class="tile" href="services.html#missions"><img src="assets/img/photos/kinshasa-port-1200.webp" srcset="assets/img/photos/kinshasa-port-1200.webp 1200w, assets/img/photos/kinshasa-port-2400.webp 2400w" sizes="(max-width: 900px) 100vw, 33vw" alt="Cranes at the river port of Kinshasa at golden hour" style="object-position:center" decoding="async" loading="lazy">
+        <div class="tile__body"><span class="tile__kicker">Kinshasa · Head office</span><p class="tile__cap">The DRC, measured from the inside.</p><span class="tile__pill">Economic missions</span></div></a>
+      <a class="tile" href="scorecard.html"><img src="assets/img/photos/founder-1200.webp" srcset="assets/img/photos/founder-1200.webp 1200w, assets/img/photos/founder-2400.webp 2400w" sizes="(max-width: 900px) 100vw, 33vw" alt="An entrepreneur working on her laptop" style="object-position:60% center" decoding="async" loading="lazy">
+        <div class="tile__body"><span class="tile__kicker">For SMEs · Free</span><p class="tile__cap">Know where your business stands.</p><span class="tile__pill">SME Scorecard</span></div></a>
+      <a class="tile" href="about.html"><img src="assets/img/photos/johannesburg-1200.webp" srcset="assets/img/photos/johannesburg-1200.webp 1200w, assets/img/photos/johannesburg-2400.webp 2400w" sizes="(max-width: 900px) 100vw, 33vw" alt="The Johannesburg skyline at golden hour" style="object-position:center" decoding="async" loading="lazy">
+        <div class="tile__body"><span class="tile__kicker">Johannesburg · Office</span><p class="tile__cap">South Africa, and the region beyond.</p><span class="tile__pill">About Vertex</span></div></a>
+    </div>
   </div>
 </section>
 
@@ -417,10 +415,7 @@
 <!-- MISSIONS -->
 <section class="section section--mist" id="missions" aria-labelledby="mi-h">
   <div class="container split" style="align-items:stretch">
-    <div class="photo" role="img" aria-label="Business roundtable in Kinshasa" style="flex:1 1 480px">
-      <!-- Replace with a real photo: <img src="assets/img/roundtable.jpg" alt="..."> -->
-      <span class="photo__cap">A roundtable in Kinshasa, lit by a pendant lamp</span>
-    </div>
+    <div class="photo photo--img" style="flex:1 1 480px"><img src="assets/img/photos/boardroom-1200.webp" srcset="assets/img/photos/boardroom-1200.webp 1200w, assets/img/photos/boardroom-2400.webp 2400w" sizes="(max-width: 900px) 100vw, 50vw" alt="A business roundtable around a long meeting table" style="object-position:center" decoding="async" loading="lazy"></div>
     <div class="stack gap-24" style="flex:1 1 480px;justify-content:center">
       <div style="display:flex;gap:16px"><span class="num" style="padding-top:10px">07</span><h2 id="mi-h" class="title">The right table, the right <span class="lit">call</span>.</h2></div>
       <p class="lead">Economic missions put investors, companies and ESOs in the room with the people who matter. Every mission opens with a Vertex data briefing.</p>
