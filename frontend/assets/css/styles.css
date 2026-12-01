@@ -562,3 +562,23 @@ button, input, select, textarea { font: inherit; }
 .nav-toggle span, .nav-toggle span::before, .nav-toggle span::after { background: #000; }
 @media (max-width: 1080px) { .nav { background: #fff; border-bottom-color: #E3E3E3; } .nav a { border-bottom-color: #EDEDED; } }
 .site-header { background: rgba(255,255,255,.96); }
+
+/* =========================================================
+   Africa map (About)
+   ========================================================= */
+.section--map { background: radial-gradient(ellipse 60% 70% at 75% 55%, rgba(27,117,188,.28), rgba(0,0,0,0) 70%), #000; border-top: 0; overflow: hidden; }
+.africa-map { position: relative; margin: 0; max-width: 620px; justify-self: center; margin-inline: auto; width: 100%; }
+.africa-map img { width: 100%; height: auto; }
+.map-label { position: absolute; display: flex; flex-direction: column; gap: 2px; pointer-events: none; }
+.map-label b { font-family: var(--serif); font-weight: 400; font-size: clamp(18px, 2vw, 26px); line-height: 1; color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,.8); }
+.map-label small { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--amber); }
+.map-label--kin { left: 47.6%; top: 57.9%; transform: translate(calc(-100% - 16px), -50%); text-align: right; align-items: flex-end; }
+.map-label--jhb { left: 65.6%; top: 87.5%; transform: translate(16px, -50%); }
+.map-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 13px; color: var(--soft); }
+.map-legend li { display: flex; align-items: center; gap: 14px; }
+.map-legend b { color: #fff; font-weight: 500; }
+.map-legend i { flex: none; width: 28px; height: 16px; border-radius: 4px; }
+.lg-focus { background: linear-gradient(135deg, var(--sky), var(--blue)); box-shadow: 0 0 0 2px var(--amber), 0 0 14px rgba(246,171,34,.6); }
+.lg-link { height: 2px !important; background: repeating-linear-gradient(90deg, var(--sky) 0 6px, transparent 6px 11px); box-shadow: 0 0 8px var(--sky); }
+.lg-next { border: 1px solid rgba(4,174,239,.7); background: rgba(4,174,239,.08); }
+.map-label--kin { transform: translate(calc(-100% - 22px), -95%); }
