@@ -582,3 +582,15 @@ button, input, select, textarea { font: inherit; }
 .lg-link { height: 2px !important; background: repeating-linear-gradient(90deg, var(--sky) 0 6px, transparent 6px 11px); box-shadow: 0 0 8px var(--sky); }
 .lg-next { border: 1px solid rgba(4,174,239,.7); background: rgba(4,174,239,.08); }
 .map-label--kin { transform: translate(calc(-100% - 22px), -95%); }
+
+/* Post-its ("Scattered" card) */
+.postits { position: relative; height: 104px; }
+.postit { position: absolute; width: 38px; height: 38px; border-radius: 2px 2px 6px 2px; box-shadow: 0 6px 12px -4px rgba(0,0,0,.25); }
+.postit::before, .postit::after { content: ''; position: absolute; left: 6px; right: 8px; height: 2px; border-radius: 1px; background: rgba(0,0,0,.18); }
+.postit::before { top: 12px; } .postit::after { top: 19px; right: 14px; }
+.postit--amber { background: #F6AB22; }
+.postit--sky { background: #04AEEF; }
+.postit--mist { background: #EBEBEB; }
+.postit--blue { background: #1B75BC; } .postit--blue::before, .postit--blue::after { background: rgba(255,255,255,.35); }
+.postit--pink { background: #F7A8B8; }
+.hero--clean.section--paper { padding-bottom: clamp(64px, 8vw, 112px); }
